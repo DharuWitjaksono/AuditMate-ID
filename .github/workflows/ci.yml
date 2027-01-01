@@ -33,3 +33,11 @@ jobs:
           node --check test/api.test.js
       - name: Run API regression tests
         run: npm test
+      - name: Preserve generated npm lockfile for dependency review
+        if: matrix.node-version == 20
+        uses: actions/upload-artifact@v4
+        with:
+          name: npm-lockfile-node20
+          path: package-lock.json
+          if-no-files-found: error
+          retention-days: 1
