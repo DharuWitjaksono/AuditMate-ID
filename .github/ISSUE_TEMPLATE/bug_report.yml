@@ -1,0 +1,53 @@
+name: Laporan Bug
+description: Laporkan perilaku AuditMate ID yang tidak sesuai.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Jangan sertakan API key, token, data pribadi, data klien, atau working papers. Untuk masalah keamanan, ikuti SECURITY.md dan jangan membuka issue publik.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Ringkasan
+      description: Apa yang terjadi?
+      placeholder: Jelaskan masalah secara singkat.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Langkah reproduksi
+      description: Tuliskan langkah yang aman dan dapat diulang.
+      placeholder: |
+        1. Jalankan aplikasi...
+        2. Buka...
+        3. Kirim...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Hasil yang diharapkan
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Hasil aktual
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Lingkungan
+      description: Versi Node.js, npm, OS, browser, dan commit (jangan masukkan secret).
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log yang sudah disanitasi
+      description: Hapus API key, header Authorization, data pribadi, dan isi percakapan rahasia.
+    validations:
+      required: false

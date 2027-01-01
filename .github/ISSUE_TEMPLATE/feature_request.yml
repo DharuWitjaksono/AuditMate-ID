@@ -1,0 +1,32 @@
+name: Usulan Fitur
+description: Usulkan peningkatan untuk pembelajaran akuntansi dan audit.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah atau kebutuhan
+      description: Kebutuhan pengguna apa yang ingin diselesaikan?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Usulan solusi
+      description: Jelaskan perilaku yang diharapkan.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Batasan dan risiko
+      description: Sebutkan dampak pada data, privasi, standar, API, dan operasional.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatif
+      description: Adakah pendekatan lain yang telah dipertimbangkan?
+    validations:
+      required: false
